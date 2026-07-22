@@ -32,7 +32,7 @@ Building the **Pocket ecosystem** — a collection of reusable infrastructure li
 
 #### Infrastructure
 
-- 🟢 **PocketFiles** — Active development
+- 🟢 **[PocketFiles](https://github.com/chyVacheck/PocketFiles)** — Active development
 - ⚪ **PocketJobs** — Planned
 - ⚪ **PocketNotify** — Planned
 
@@ -40,7 +40,7 @@ Building the **Pocket ecosystem** — a collection of reusable infrastructure li
 
 - 🟡 **PocketCRM** — Early planning
 
-The current focus is PocketFiles, reusable file-management infrastructure designed to separate physical file storage from business usage and provide a clean foundation for file handling in Java applications.
+The current focus is [PocketFiles](https://github.com/chyVacheck/PocketFiles), a reusable file management infrastructure designed to separate physical file storage from business usage and provide a clean foundation for file handling in Java applications.
 
 In the future, PocketCRM will serve as a practical product built on top of the Pocket infrastructure, using components such as PocketFiles, PocketJobs and PocketNotify.
 
@@ -61,13 +61,13 @@ In the future, PocketCRM will serve as a practical product built on top of the P
 
 ## Featured Projects
 
-### 📦 PocketFiles
+### 📦 [PocketFiles](https://github.com/chyVacheck/PocketFiles)
 
 **Status:** Active development
 
-Reusable file-management infrastructure for Java applications.
+PocketFiles is a reusable file management infrastructure for Java applications.
 
-PocketFiles is being designed around:
+It is designed around:
 
 - physical file and file-usage separation;
 - configurable persistence;
@@ -78,7 +78,7 @@ PocketFiles is being designed around:
 - extensible architecture;
 - integration with business applications.
 
-The repository will be published after the first public-ready version is prepared.
+> Designed around files, not business entities.
 
 ### Evo
 

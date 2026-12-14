@@ -24,38 +24,13 @@ I enjoy designing maintainable architectures, explicit APIs, reusable infrastruc
 
 ---
 
-## 🚀 Current Mission
+## 🚀 Current Focus
 
-Building the **Pocket ecosystem** — a collection of reusable infrastructure libraries and developer tools for Java applications.
+I'm building the **Pocket ecosystem**, starting with open-source infrastructure for Java applications.
 
-### Ecosystem progress
-
-#### Infrastructure
-
-- 🟢 **[PocketFiles](https://github.com/chyVacheck/PocketFiles)** — Active development
-- ⚪ **PocketJobs** — Planned
-- ⚪ **PocketNotify** — Planned
-
-#### Products
-
-- 🟡 **PocketCRM** — Early planning
-
-The current focus is [PocketFiles](https://github.com/chyVacheck/PocketFiles), a reusable file management infrastructure designed to separate physical file storage from business usage and provide a clean foundation for file handling in Java applications.
-
-In the future, PocketCRM will serve as a practical product built on top of the Pocket infrastructure, using components such as PocketFiles, PocketJobs and PocketNotify.
-
-### Current PocketFiles goals
-
-- Design a maintainable and extensible architecture
-- Implement configurable persistence with SQLite
-- Separate physical files from their business usages
-- Support file metadata and lifecycle management
-- Provide storage abstractions
-- Add deduplication capabilities
-- Build a clean public API
-- Prepare documentation and usage examples
-- Publish the first public release
-- Explore a future Spring Boot Starter
+- 🟢 **[PocketFiles](https://github.com/chyVacheck/PocketFiles)** — released on Maven Central and actively maintained
+- ⚪ **PocketJobs** and **PocketNotify** — planned
+- 🟡 **PocketCRM** — early planning
 
 ---
 
@@ -63,22 +38,9 @@ In the future, PocketCRM will serve as a practical product built on top of the P
 
 ### 📦 [PocketFiles](https://github.com/chyVacheck/PocketFiles)
 
-**Status:** Active development
+**File management, built for Java 21+.** PocketFiles keeps physical files separate from the business records that use them. It handles SHA-256 deduplication, file metadata and lifecycle operations.
 
-PocketFiles is a reusable file management infrastructure for Java applications.
-
-It is designed around:
-
-- physical file and file-usage separation;
-- configurable persistence;
-- storage abstraction;
-- file metadata management;
-- deduplication;
-- lifecycle operations;
-- extensible architecture;
-- integration with business applications.
-
-> Designed around files, not business entities.
+**[Version 0.2.0 on Maven Central](https://repo.maven.apache.org/maven2/com/chyvacheck/pocket-files-core/0.2.0/)** includes a filesystem storage adapter and a choice of SQLite or MongoDB for metadata.
 
 ### Evo
 
@@ -114,13 +76,15 @@ The project explores:
 
 <p>
   <img src="https://github.com/devicons/devicon/blob/master/icons/mongodb/mongodb-original.svg" title="MongoDB" alt="MongoDB" width="45" height="45"/>&nbsp;
+  <img src="https://github.com/devicons/devicon/blob/master/icons/postgresql/postgresql-original.svg" title="PostgreSQL" alt="PostgreSQL" width="45" height="45"/>&nbsp;
   <img src="https://github.com/devicons/devicon/blob/master/icons/redis/redis-original.svg" title="Redis" alt="Redis" width="45" height="45"/>&nbsp;
   <img src="https://github.com/devicons/devicon/blob/master/icons/sqlite/sqlite-original.svg" title="SQLite" alt="SQLite" width="45" height="45"/>&nbsp;
 </p>
 
 - **MongoDB** — primary database experience in Java and Node.js applications
+- **PostgreSQL** — relational data and transactional workflows in Java applications
 - **Redis** — application-level caching in Node.js applications
-- **SQLite** — currently being used in PocketFiles
+- **SQLite** — supported as a metadata backend in PocketFiles
 
 ### Frontend
 
